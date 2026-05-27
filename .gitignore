@@ -60,7 +60,11 @@ coverage/
 
 # Tauri assets/icons (keep dev icons in src-tauri/icons if needed)
 
-# Enterprise / closed-source modules
+# Qoder IDE data
+.qoder/
+
+# Static website
+website/
 enterprise/*/
 enterprise/voice-engine/
 enterprise/analytics/
