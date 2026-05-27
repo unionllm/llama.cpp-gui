@@ -1,0 +1,35 @@
+[package]
+name = "uniollm"
+version = "0.1.0"
+description = "UnioLLM - 本地大模型桌面客户端"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+name = "uniollm_lib"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-shell = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-http = "2"
+tauri-plugin-process = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "stream"] }
+uuid = { version = "1", features = ["v4"] }
+scraper = "0.18"
+futures-util = "0.3"
+tokio-util = "0.7"
+urlencoding = "2"
+chrono = "0.4"
+clap = { version = "4", features = ["derive"] }
+sysinfo = "0.32"
+dirs = "5"
+base64 = "0.22"
