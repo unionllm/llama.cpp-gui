@@ -65,6 +65,11 @@ coverage/
 
 # Static website
 website/
+
+# Internal docs
+docs/
+documents/
+
 enterprise/*/
 enterprise/voice-engine/
 enterprise/analytics/
