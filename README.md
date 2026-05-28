@@ -4,14 +4,23 @@
 
 **The professional's desktop for local AI inference**
 
-[![Windows](https://img.shields.io/badge/Windows-10%2F11-00a98f?style=flat-square)](https://github.com/uniollm/uniollm/releases)
+[![Windows](https://img.shields.io/badge/Windows-10%2F11-00a98f?style=flat-square)](https://github.com/unionllm/llama.cpp-gui/releases)
 [![License](https://img.shields.io/badge/license-MIT-00a98f?style=flat-square)](LICENSE)
-[![GitHub release](https://img.shields.io/github/v/release/uniollm/uniollm?style=flat-square&color=00a98f)](https://github.com/uniollm/uniollm/releases)
-[![CI/CD](https://img.shields.io/github/actions/workflow/status/uniollm/uniollm/.github/workflows/ci.yml?style=flat-square&color=00a98f)](https://github.com/uniollm/uniollm/actions)
+[![GitHub release](https://img.shields.io/github/v/release/unionllm/llama.cpp-gui?style=flat-square&color=00a98f)](https://github.com/unionllm/llama.cpp-gui/releases)
+[![CI/CD](https://img.shields.io/github/actions/workflow/status/unionllm/llama.cpp-gui/.github/workflows/ci.yml?style=flat-square&color=00a98f)](https://github.com/unionllm/llama.cpp-gui/actions)
 
 </div>
 
 UnioLLM is a professional-grade desktop client for [llama.cpp](https://github.com/ggerganov/llama.cpp). It wraps the power of local LLM inference in a native, beautiful interface — with real-time GPU monitoring, multi-backend orchestration, voice chat, and model management that Ollama and LM Studio don't offer.
+
+<div align="center">
+  <img src="assets/screenshots/LLM Server-model.png" alt="Server Control & Model Loading" width="48%" />
+  <img src="assets/screenshots/Chat.png" alt="Chat Interface" width="48%" />
+</div>
+<div align="center">
+  <img src="assets/screenshots/LLM Server-config.png" alt="Server Configuration" width="48%" />
+  <img src="assets/screenshots/Models-LocalModels.png" alt="Model Management" width="48%" />
+</div>
 
 > **Note:** Screenshots coming soon. In the meantime, check the [demo script](docs/demo-script.md) for a feature walkthrough.
 
@@ -154,8 +163,8 @@ The MIT-licensed core includes the full chat interface, model management, GPU mo
 
 We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
-- [Bug Reports](https://github.com/uniollm/uniollm/issues)
-- [Feature Requests](https://github.com/uniollm/uniollm/issues)
+- [Bug Reports](https://github.com/unionllm/llama.cpp-gui/issues)
+- [Feature Requests](https://github.com/unionllm/llama.cpp-gui/issues)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Security Policy](SECURITY.md)
 
